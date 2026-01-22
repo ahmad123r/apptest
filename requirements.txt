@@ -1,0 +1,19 @@
+# Core API Framework
+fastapi
+uvicorn
+pydantic
+
+# HTTP Client
+httpx
+
+# File Upload Support
+python-multipart
+
+# PyTorch (for translation models)
+torch
+
+# Translation Models (Unsloth)
+unsloth
+
+# Emotion Detection Model
+funasr
